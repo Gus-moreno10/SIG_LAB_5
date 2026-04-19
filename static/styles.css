@@ -1,0 +1,115 @@
+/* Fondo general */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+}
+
+/* Contenedor principal */
+.contenedor {
+  width: 95%;
+  max-width: 1200px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  color: #1f3b73;
+  margin-bottom: 20px;
+}
+
+/* Distribución horizontal */
+.panel-principal {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* MAPA */
+#mapa {
+  width: 65%;
+  height: 420px;
+  border-radius: 12px;
+  border: 2px solid #d0d7de;
+}
+
+/* PANEL DERECHO */
+.panel-lateral {
+  width: 32%;
+  min-height: 420px;
+  background: #f8fafc;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Título lateral */
+.panel-lateral h2 {
+  text-align: center;
+  color: #1f3b73;
+}
+
+/* Lista */
+#listaCoordenadas {
+  height: 220px;
+  overflow-y: auto;
+  list-style: none;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 10px;
+  background: white;
+}
+
+#listaCoordenadas li {
+  padding: 8px;
+  margin: 5px 0;
+  background: #eaf4ff;
+  border-left: 4px solid #2563eb;
+  border-radius: 6px;
+}
+
+/* BOTONES */
+.botones {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+/* Botón guardar */
+#guardarBD {
+  background-color: #16a34a;
+}
+
+#guardarBD:hover {
+  background-color: #15803d;
+}
+
+/* Botón PDF */
+#reportePDF {
+  background-color: #dc2626;
+}
+
+#reportePDF:hover {
+  background-color: #b91c1c;
+}

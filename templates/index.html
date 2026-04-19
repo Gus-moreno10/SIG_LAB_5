@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa Web SIG-747</title>
+
+  <!-- Librería Leaflet -->
+  <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+<div class="contenedor">
+
+  <!-- Título principal -->
+  <h1>Mapa Web SIG-747</h1>
+
+  <!-- Contenedor horizontal -->
+  <div class="panel-principal">
+
+    <!-- Mapa -->
+    <div id="mapa"></div>
+
+    <!-- Panel lateral -->
+    <div class="panel-lateral">
+      <h2>Coordenadas Capturadas</h2>
+
+      <!-- Lista -->
+      <ul id="listaCoordenadas"></ul>
+
+      <!-- Botones -->
+      <div class="botones">
+        <button id="guardarBD">💾 Guardar en BD</button>
+        <button id="reportePDF">📄 Generar PDF</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- Script propio -->
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
